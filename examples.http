@@ -1,0 +1,26 @@
+### Listar todas
+GET http://localhost:8000/tareas
+
+### Crear
+POST http://localhost:8000/tareas
+Content-Type: application/json
+
+{
+  "titulo": "Primera tarea",
+  "descripcion": "Descripción opcional"
+}
+
+### Obtener por ID
+GET http://localhost:8000/tareas/1
+
+### Actualizar por ID
+PUT http://localhost:8000/tareas/1
+Content-Type: application/json
+
+{
+  "titulo": "Tarea actualizada",
+  "descripcion": "Nueva descripción"
+}
+
+### Eliminar por ID
+DELETE http://localhost:8000/tareas/1
